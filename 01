@@ -1,0 +1,11 @@
+# Rendre le script exécutable
+chmod +x setup_github_repo.sh
+
+# Modifier les variables dans le script
+nano setup_github_repo.sh
+# Changez:
+# GITHUB_USER="votre-username"
+# TOKEN="votre-token-github"
+
+# Exécuter le script
+./setup_github_repo.sh
